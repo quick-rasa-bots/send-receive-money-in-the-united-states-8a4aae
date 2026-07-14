@@ -1,0 +1,28 @@
+# LLM + action server config.
+# Set OPENAI_API_KEY in your environment (see .env.example).
+action_endpoint:
+  url: "http://localhost:5055/webhook"
+
+model_groups:
+  - id: openai_llm
+    models:
+      - provider: openai
+        model: gpt-4o-mini
+        api_key: ${OPENAI_API_KEY}
+
+  - id: openai_embeddings
+    models:
+      - provider: openai
+        model: text-embedding-3-large
+        api_key: ${OPENAI_API_KEY}
+
+# Contextual response rephraser: rewrites template responses to fit the
+# conversation (warmer, acknowledges what the user just asked) instead of
+# emitting flat canned text. Opt-in per response via `metadata: {rephrase: true}`
+# in domain.yml (set rephrase_all: true here to rephrase every response).
+# prompt_template makes it consultative + acknowledging (the default just rewords).
+nlg:
+  type: rephrase
+  llm:
+    model_group: openai_llm
+  prompt_template: prompts/rephrase_prompt.jinja2

@@ -1,0 +1,29 @@
+<!--
+  quick-rasa chat widget for Send & Receive Money in the United States
+  Paste this into your site's HTML. Replace RASA_SERVER_URL with your deployed
+  Rasa server (the SocketIO endpoint, e.g. https://bot.yourdomain.com).
+  Colors/fonts below were auto-detected from https://www.westernunion.com/us/en/home.html.
+-->
+<script
+  type="module"
+  src="https://unpkg.com/@rasahq/chat-widget-ui/dist/rasa-chatwidget/rasa-chatwidget.esm.js"
+></script>
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/@rasahq/chat-widget-ui/dist/rasa-chatwidget/rasa-chatwidget.css"
+/>
+
+<style>
+  rasa-chatbot-widget {
+    --rasa-chatwidget-primary-color: #007bff;
+    --rasa-chatwidget-secondary-color: #ffdd00;
+    --rasa-chatwidget-background-color: #FFFFFF;
+    --rasa-chatwidget-text-color: #212529;
+    --rasa-chatwidget-font-family: Roboto, "Noto Sans", sans-serif;
+  }
+</style>
+
+<rasa-chatbot-widget
+  server-url="RASA_SERVER_URL"
+  title="Send & Receive Money in the United States Assistant"
+></rasa-chatbot-widget>

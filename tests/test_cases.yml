@@ -1,0 +1,20 @@
+test_cases:
+- test_case: knowledge question routes to search
+  steps:
+  - user: What can you tell me about Send & Receive Money in the United States?
+    assertions:
+    - flow_started: pattern_search
+- test_case: contact request links the user to the form
+  steps:
+  - user: I'd like to get in touch and share my contact details
+    assertions:
+    - flow_started: contact
+    - bot_uttered:
+        utter_name: utter_contact_link
+- test_case: form_1 request links the user to the form
+  steps:
+  - user: I'd like to submit the form 2
+    assertions:
+    - flow_started: form_1
+    - bot_uttered:
+        utter_name: utter_form_1_link

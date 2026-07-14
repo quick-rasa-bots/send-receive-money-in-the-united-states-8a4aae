@@ -1,0 +1,49 @@
+flows:
+  contact:
+    description: Point the user to the customer inquiries on Send & Receive Money
+      in the United States. Start this ONLY when the user clearly wants to do this
+      or hand over their details — e.g. 'sign me up', 'request a demo', 'get in touch'.
+      Do NOT start it for general questions about Send & Receive Money in the United
+      States, its products, pricing, or content — those are knowledge questions.
+    steps:
+    - action: utter_contact_link
+  form_1:
+    description: Point the user to the money transfer report on Send & Receive Money
+      in the United States. Start this ONLY when the user clearly wants to do this
+      or hand over their details — e.g. 'sign me up', 'request a demo', 'get in touch'.
+      Do NOT start it for general questions about Send & Receive Money in the United
+      States, its products, pricing, or content — those are knowledge questions.
+    steps:
+    - action: utter_form_1_link
+  pattern_session_start:
+    description: Flow for starting the conversation.
+    nlu_trigger:
+    - intent: session_start
+    steps:
+    - action: utter_session_greeting
+  pattern_search:
+    description: Handle knowledge-based questions about the website.
+    steps:
+    - action: action_trigger_search
+  pattern_cannot_handle:
+    description: Repair failed command generation by answering from the site's knowledge
+      base.
+    steps:
+    - noop: true
+      next:
+      - if: context.reason is "cannot_handle_no_relevant_answer"
+        then:
+        - action: utter_no_relevant_answer_found
+          next: END
+      - if: context.reason is "cannot_handle_chitchat"
+        then:
+        - action: utter_cannot_handle
+          next: END
+      - else:
+        - action: action_trigger_search
+          next: END
+  pattern_completed:
+    description: A conversation step has completed.
+    steps:
+    - noop: true
+      next: END

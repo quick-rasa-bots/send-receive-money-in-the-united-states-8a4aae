@@ -1,0 +1,36 @@
+version: '3.1'
+responses:
+  utter_contact_link:
+  - text: /contact https://www.westernunion.com/global/en/rmo-form.html
+    metadata:
+      rephrase: true
+  utter_form_1_link:
+  - text: /form_1 https://www.westernunion.com/global/en/carf-form.html
+    metadata:
+      rephrase: true
+  utter_session_greeting:
+  - text: Welcome to Western Union! I'm here to help you send and receive money easily
+      and securely.
+  utter_no_knowledge_base:
+  - text: 'I''m sorry, but I''m not sure how to help with that. Please feel free to
+      ask anything else! You can reach the team here: https://www.westernunion.com/global/en/rmo-form.html'
+    metadata:
+      rephrase: true
+  utter_no_relevant_answer_found:
+  - text: 'I''m sorry, but I''m not sure how to help with that. Please feel free to
+      ask anything else! You can reach the team here: https://www.westernunion.com/global/en/rmo-form.html'
+    metadata:
+      rephrase: true
+  utter_cannot_handle:
+  - text: 'I''m sorry, but I''m not sure how to help with that. Please feel free to
+      ask anything else! You can reach the team here: https://www.westernunion.com/global/en/rmo-form.html'
+    metadata:
+      rephrase: true
+  utter_internal_error_rasa:
+  - text: 'Oops! It seems there was an issue. Let''s try that again. You can also
+      reach the team directly here: https://www.westernunion.com/global/en/rmo-form.html'
+    metadata:
+      rephrase: true
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

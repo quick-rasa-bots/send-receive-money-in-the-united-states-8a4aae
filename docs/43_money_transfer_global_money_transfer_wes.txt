@@ -1,0 +1,236 @@
+# Money Transfer | Global Money Transfer | Western Union
+Source: https://www.westernunion.com/us/en/web/global-country-selection
+
+Select your preferred country’s website
+Registration country will determine which country you need to log in to, and payment methods are linked to this country.
+Argentina
+Austria
+Belgium
+Brazil
+Bulgaria
+Croatia
+Cyprus
+Czech Republic
+Denmark
+Estonia
+Finland
+France
+Germany
+Hong Kong
+Hungary
+Iceland
+India
+Ireland
+Italy
+Japan
+Latvia
+Liechtenstein
+Lithuania
+Luxembourg
+Malaysia
+Malta
+Netherlands
+New Zealand
+Norway
+Poland
+Portugal
+Romania
+Singapore
+Slovakia
+Slovenia
+Spain
+Sweden
+Switzerland
+United Kingdom
+United States
+Afghanistan
+Albania
+American Samoa
+Andorra
+Angola
+Anguilla
+Antigua And Barbuda
+Aruba
+Australia
+Azerbaijan
+Bahamas
+Bahrain
+Bangladesh
+Barbados
+Belgium US Military Base
+Belize
+Benin
+Bermuda
+Bhutan
+Bolivia
+Bosnia and Herzegovina
+Botswana
+British Virgin Islands
+Brunei Darussalam
+Burkina Faso
+Burundi
+Cambodia
+Cameroon
+Canada
+Cape Verde
+Cayman Islands
+Central African Republic
+Chad
+Chile
+China
+Colombia
+Comoros
+Congo-Brazzaville
+Congo-Democratic Republic
+Cook Islands
+Costa Rica
+Cuba US Military Base
+Curacao
+Cyprus (Northern)
+Djibouti
+Djibouti US Military Base
+Dominica
+Dominican Republic
+East Timor
+Ecuador
+Egypt
+El Salvador
+Equatorial Guinea
+Eritrea
+Ethiopia
+Falkland Islands (Malvinas)
+Faroe Islands
+Fiji
+French Guiana
+French Polynesia
+Gabon
+Gambia
+Georgia
+Germany US Military Base
+Ghana
+Gibraltar
+Greece
+Greece US Military Base
+Greenland
+Grenada
+Guadeloupe
+Guam
+Guam US Military Base
+Guatemala
+Guinea
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+Honduras US Military Base
+Indonesia
+Iraq
+Iraq US Military Base
+Israel
+Italy US Military Base
+Ivory Coast
+Jamaica
+Japan US Military Base
+Jordan
+Kazakhstan
+Kenya
+Kiribati
+Korea US Military Base
+Korea, Republic of
+Kosovo
+Kosovo US Military Base
+Kuwait
+Kuwait US Military Base
+Kyrghyz Republic
+Laos
+Lebanon
+Lesotho
+Liberia
+Macau
+Madagascar
+Malawi
+Maldives
+Mali
+Marshall Islands
+Martinique
+Mauritius
+Mayotte
+Mexico
+Micronesia
+Moldova
+Mongolia
+Montenegro
+Montserrat
+Morocco
+Mozambique
+Myanmar
+Namibia
+Nauru
+Nepal
+Netherlands US Military Base
+Nicaragua
+Niger
+Nigeria
+Niue
+North Macedonia
+Northern Mariana Islands
+Oman
+Pakistan
+Palau
+Panama
+Papua New Guinea
+Paraguay
+Peru
+Philippines
+Portugal US Military Base
+Puerto Rico
+Qatar
+Qatar US Military Base
+Reunion Island
+Rwanda
+Saint Barthelemy
+Saint Kitts And Nevis
+Saint Lucia
+Saint Vincent And The Grenadines
+Samoa
+Saudi Arabia
+Senegal
+Serbia
+Seychelles
+Sierra Leone
+Solomon Islands
+Somalia
+South Africa
+Spain US Military Base
+Sri Lanka
+St. Maarten
+State of Palestine
+Sudan
+Suriname
+Syria
+Taiwan
+Tajikistan
+Tanzania
+Thailand
+Togo
+Tonga
+Trinidad and Tobago
+Tunisia
+Turkey
+Turkey US Military Base
+Turkmenistan
+Turks and Caicos Islands
+Tuvalu
+Uganda
+Ukraine
+United Arab Emirates
+United Kingdom US Military Base
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Virgin Islands (US)
+Yemen
+Zambia
+Zimbabwe

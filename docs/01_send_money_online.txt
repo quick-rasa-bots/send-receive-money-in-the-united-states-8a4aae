@@ -1,0 +1,15 @@
+# Send Money Online
+Source: https://www.westernunion.com/us/en/web/send-money/start
+
+Send Money Online
+mywu.profile_instruction_header
+refer-friend.profile_instruction_raf_subtitle
+mywu.profile_instruction_btn
+Send Money Online
+Frequently selected countries or regions
+To transfer money online using Bank transfer as an option, you need to be verified. Until then, please use Credit/debit card to complete your transfer. We will verify your ID online.
+Ok
+session_expire_popup.popup_heading
+session_expire_popup.popup_message
+session_expire_popup.inminutes_text
+session_expire_popup.popup_button_text

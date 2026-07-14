@@ -1,0 +1,16 @@
+# Log In with Western Union in the United States
+Source: https://www.westernunion.com/us/en/web/user/login
+
+Log In with Western Union in the United States
+mywu.profile_instruction_header
+refer-friend.profile_instruction_raf_subtitle
+mywu.profile_instruction_btn
+Welcome to Western Union
+Sending money from
+United States
+New to Western Union?
+Register
+session_expire_popup.popup_heading
+session_expire_popup.popup_message
+session_expire_popup.inminutes_text
+session_expire_popup.popup_button_text
